@@ -1,5 +1,7 @@
 # Aug26_Start
 
+> Updated: 2026-08-18 — README improved and extended.
+
 A simple Spring Boot REST API project that performs addition of two numbers and returns the result.
 
 ## Overview
